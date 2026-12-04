@@ -1,0 +1,28 @@
+D:\КОТЕЛОК\практика\program\YourZap\yz1\bin\Debug\yz1.exe.config
+D:\КОТЕЛОК\практика\program\YourZap\yz1\bin\Debug\yz1.exe
+D:\КОТЕЛОК\практика\program\YourZap\yz1\bin\Debug\yz1.pdb
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.csproj.AssemblyReference.cache
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.Properties.Resources.resources
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.csproj.GenerateResource.cache
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.csproj.CoreCompileInputs.cache
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.exe
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.pdb
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.MenuForm.resources
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.AboutProgramForm.resources
+D:\КОТЕЛОК\практика\program\YourZap\yz1\obj\Debug\yz1.Table.resources
+D:\КОТЕЛОК\практика\program\YourZap\yz1\bin\Debug\DBtable.mdf
+D:\КОТЕЛОК\практика\program\YourZap\yz1\bin\Debug\DBtable_log.ldf
+D:\КОТЕЛОК\mission completed\YourZap\yz1\bin\Debug\DBtable.mdf
+D:\КОТЕЛОК\mission completed\YourZap\yz1\bin\Debug\DBtable_log.ldf
+D:\КОТЕЛОК\mission completed\YourZap\yz1\bin\Debug\yz1.exe.config
+D:\КОТЕЛОК\mission completed\YourZap\yz1\bin\Debug\yz1.exe
+D:\КОТЕЛОК\mission completed\YourZap\yz1\bin\Debug\yz1.pdb
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.csproj.AssemblyReference.cache
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.AboutProgramForm.resources
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.MenuForm.resources
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.Properties.Resources.resources
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.Table.resources
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.csproj.GenerateResource.cache
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.csproj.CoreCompileInputs.cache
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.exe
+D:\КОТЕЛОК\mission completed\YourZap\yz1\obj\Debug\yz1.pdb
